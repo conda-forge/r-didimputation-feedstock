@@ -3,7 +3,7 @@
 
 package:
   name: r-didimputation
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b1c162c3bd397c254046da3568f1de244d233516dc903cc0a1109cfce9b3b1d9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
